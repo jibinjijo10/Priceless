@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1087747938804",
+    "project_id": "priceley-82275",
+    "storage_bucket": "priceley-82275.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087747938804:android:43bd592e78aba732e701a1",
+        "android_client_info": {
+          "package_name": "com.example.smartpricetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnLR4tUabyATrHSiwZ9LEeU-u_N5ofbHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
